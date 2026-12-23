@@ -56,8 +56,12 @@ export const formatPhoneNumber = (phone:string)=>{
 
 
 export const convertDate = (dateString:string)=>{
+  if(!dateString) return ''
+
+  if(dateString.includes('/')) return dateString
+
   const splitDate = dateString.split('-')
-    
-  return `${splitDate[2]}/${splitDate[1]}/${splitDate[0]}`
+
+  return `${splitDate[1]}/${splitDate[1]}/${splitDate[0]}`
 }
 
