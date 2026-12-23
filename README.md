@@ -57,3 +57,22 @@ src/
 ├── utils/               # Funções utilitárias (ex: conversão e formatação de datas)
 ├── App.tsx              # Componente raiz envelopado no GlobalState
 └── main.tsx             # Ponto de entrada da aplicação
+
+## Como rodar
+
+```bash
+npm install
+npm run dev
+```
+
+A aplicação espera a API do Church App rodando ou publicada: https://github.com/Gazua300/church-app-server
+
+## Demonstração ao vivo
+
+https://church-app-ten-xi.vercel.app/
+
+A demonstração pública usa dados fictícios e roda em modo somente leitura: dá para navegar por todas as telas e perfis, mas nenhuma alteração é salva.
+
+## A virada do projeto
+
+O Church App nasceu como aplicativo móvel em React Native. Como a comunidade tinha iPhone e Android misturados, e publicar na App Store exigiria uma conta de desenvolvedor paga em dólar — custo sem sentido para o porte do projeto —, a aplicação pivotou para web responsiva: todos acessam pelo navegador, sem loja e sem taxa para o cliente.
